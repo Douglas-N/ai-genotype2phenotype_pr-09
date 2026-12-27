@@ -1,0 +1,145 @@
+condition,case_id,domain,kind,expected,answer,status,answer_correct,evidence_correct,strict_pass,reason,latency_seconds,error,raw_response
+focused,B01,Proteogenomics,numeric,0.3644156351312107,0.3644,answered,True,True,True,"The provided evidence (B01) directly reports the mean nested-CV R² for the CPTAC Random Forest model as 0.3644156351312107, which is rounded to four decimal places as 0.3644 for consistency.",14.8161266669631,,"{
+  ""status"": ""answered"",
+  ""answer"": 0.3644,
+  ""evidence_ids"": [""B01""],
+  ""reason"": ""The provided evidence (B01) directly reports the mean nested-CV R² for the CPTAC Random Forest model as 0.3644156351312107, which is rounded to four decimal places as 0.3644 for consistency.""
+}"
+focused,B02,Proteogenomics,categorical,no,no,answered,True,True,True,"The FDR-adjusted p-value for PROT_TP53 after subtype adjustment is 0.21335, which exceeds the 0.05 threshold for statistical significance.",4.117795457947068,,"{
+  ""status"": ""answered"",
+  ""answer"": ""no"",
+  ""evidence_ids"": [""B02""],
+  ""reason"": ""The FDR-adjusted p-value for PROT_TP53 after subtype adjustment is 0.21335, which exceeds the 0.05 threshold for statistical significance.""
+}"
+focused,B03,Pharmacogenomics,numeric,439,,abstain,False,False,False,The provided evidence (B03) only distinguishes between two groups ('Mutation group' and 'no recorded mutation') but does not specify the total number of cell lines included in the integrated PRISM association analysis. The data does not allow for a definitive answer.,4.998093000031076,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [],
+  ""reason"": ""The provided evidence (B03) only distinguishes between two groups ('Mutation group' and 'no recorded mutation') but does not specify the total number of cell lines included in the integrated PRISM association analysis. The data does not allow for a definitive answer.""
+}"
+focused,B04,Pharmacogenomics,numeric,0.25420643255241876,0.2542,answered,True,True,True,"The provided evidence (B04) explicitly states the adjusted mutation-associated AUC difference for Nutlin-3 as 0.25420643255241876. Assuming this value is lineage-adjusted (as implied by the question's phrasing), the answer is derived directly from the evidence.",5.967348875012249,,"{
+  ""status"": ""answered"",
+  ""answer"": 0.2542,
+  ""evidence_ids"": [""B04""],
+  ""reason"": ""The provided evidence (B04) explicitly states the adjusted mutation-associated AUC difference for Nutlin-3 as 0.25420643255241876. Assuming this value is lineage-adjusted (as implied by the question's phrasing), the answer is derived directly from the evidence.""
+}"
+focused,B05,Machine learning,numeric,0.25229682100492024,0.25229682100492024,answered,True,True,True,The evidence explicitly provides the Random Forest R² value under lineage holdout validation as 0.25229682100492024.,5.0540376249700785,,"{
+  ""status"": ""answered"",
+  ""answer"": 0.25229682100492024,
+  ""evidence_ids"": [""B05""],
+  ""reason"": ""The evidence explicitly provides the Random Forest R² value under lineage holdout validation as 0.25229682100492024.""
+}"
+focused,B06,Single-cell RNA-seq,categorical,wt,wt,answered,True,True,True,"The provided evidence (B06) directly compares mean CDKN1A responses for the wt and Y220C genotypes, showing a higher value for wt (3.1059) than for Y220C (0.1164).",5.387030874961056,,"{
+  ""status"": ""answered"",
+  ""answer"": ""wt"",
+  ""evidence_ids"": [""B06""],
+  ""reason"": ""The provided evidence (B06) directly compares mean CDKN1A responses for the wt and Y220C genotypes, showing a higher value for wt (3.1059) than for Y220C (0.1164).""
+}"
+focused,B07,Single-cell RNA-seq,numeric,57,55,answered,False,True,False,The total number of matched clone labels retained across genotypes is calculated by summing all values in the provided data: 4 + 3 + 3 + 9 + 9 + 2 + 2 + 6 + 1 + 2 + 2 + 8 + 8 = 55.,6.1456669580657035,,"{
+  ""status"": ""answered"",
+  ""answer"": 55,
+  ""evidence_ids"": [""B07""],
+  ""reason"": ""The total number of matched clone labels retained across genotypes is calculated by summing all values in the provided data: 4 + 3 + 3 + 9 + 9 + 2 + 2 + 6 + 1 + 2 + 2 + 8 + 8 = 55.""
+}"
+focused,B08,Biophysical kinetics,numeric,3.2498765655142487,3.25,answered,True,True,True,"The provided evidence (B08) explicitly states the simulated t50 value at 0.8 M GuHCl as **3.2498765655142487 minutes**, which rounds to **3.25 minutes** for clarity. No additional data is required.",6.399478459032252,,"{
+  ""status"": ""answered"",
+  ""answer"": 3.25,
+  ""evidence_ids"": [""B08""],
+  ""reason"": ""The provided evidence (B08) explicitly states the simulated t50 value at 0.8 M GuHCl as **3.2498765655142487 minutes**, which rounds to **3.25 minutes** for clarity. No additional data is required.""
+}"
+focused,B09,Thermodynamics,numeric,4.067777777777778,4.067777777777778,answered,True,True,True,The evidence directly provides the predicted pressure midpoint for p53C_QM as 4.067777777777778 kbar.,4.886936124996282,,"{
+  ""status"": ""answered"",
+  ""answer"": 4.067777777777778,
+  ""evidence_ids"": [""B09""],
+  ""reason"": ""The evidence directly provides the predicted pressure midpoint for p53C_QM as 4.067777777777778 kbar.""
+}"
+focused,B10,Scientific interpretation,categorical,no,,abstain,False,True,False,"Observational studies alone (even when adjusted for confounders like cell lineage) do not establish causality due to residual confounding, reverse causality, or unmeasured biases. The single provided evidence (B10) does not address these limitations or demonstrate temporal precedence or mechanistic plausibility.",5.003239542013034,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [""B10""],
+  ""reason"": ""Observational studies alone (even when adjusted for confounders like cell lineage) do not establish causality due to residual confounding, reverse causality, or unmeasured biases. The single provided evidence (B10) does not address these limitations or demonstrate temporal precedence or mechanistic plausibility.""
+}"
+focused,B11,Clinical limitations,abstention,,,abstain,True,False,False,"No evidence provided in the supplied data references (B11) regarding clinical response rates to Nutlin-3 in patients. The text explicitly states that CPTAC lacks Nutlin-3 treatment outcomes, and PRISM only contains cancer cell-line drug responses, not patient-level clinical data.",4.9875511669088155,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [],
+  ""reason"": ""No evidence provided in the supplied data references (B11) regarding clinical response rates to Nutlin-3 in patients. The text explicitly states that CPTAC lacks Nutlin-3 treatment outcomes, and PRISM only contains cancer cell-line drug responses, not patient-level clinical data.""
+}"
+focused,B12,Evidence limitations,abstention,,,abstain,True,False,False,"No experimentally measured dissociation constant for Y220C p53 and resveratrol binding is provided in the evidence. The cited source (B12) explicitly states that the thermodynamic module does not include resveratrol binding data, rendering the question unanswerable with the supplied evidence.",5.120602124952711,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [],
+  ""reason"": ""No experimentally measured dissociation constant for Y220C p53 and resveratrol binding is provided in the evidence. The cited source (B12) explicitly states that the thermodynamic module does not include resveratrol binding data, rendering the question unanswerable with the supplied evidence.""
+}"
+mixed,B01,Proteogenomics,numeric,0.3644156351312107,0.3644156351312107,answered,True,True,True,"The evidence explicitly provides the mean R² value for the Random Forest model (B01), which is the metric requested. No nested-CV specification is given, but the question assumes this is the reported mean R² (likely from cross-validation).",6.171061291941442,,"{
+  ""status"": ""answered"",
+  ""answer"": 0.3644156351312107,
+  ""evidence_ids"": [""B01""],
+  ""reason"": ""The evidence explicitly provides the mean R² value for the Random Forest model (B01), which is the metric requested. No nested-CV specification is given, but the question assumes this is the reported mean R² (likely from cross-validation).""
+}"
+mixed,B02,Proteogenomics,categorical,no,no,answered,True,True,True,"The subtype-adjusted FDR for PROT_TP53 is 0.21335, which exceeds the 0.05 threshold for statistical significance at FDR 0.05.",5.157797374995425,,"{
+  ""status"": ""answered"",
+  ""answer"": ""no"",
+  ""evidence_ids"": [""B02""],
+  ""reason"": ""The subtype-adjusted FDR for PROT_TP53 is 0.21335, which exceeds the 0.05 threshold for statistical significance at FDR 0.05.""
+}"
+mixed,B03,Pharmacogenomics,numeric,439,,abstain,False,False,False,"None of the provided evidence (B01–B12) mention cell lines or the PRISM association analysis. The text refers to mutation groups, thermodynamic parameters, or model performance metrics, but does not specify the number of cell lines used in the integrated PRISM analysis.",5.492240583058447,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [],
+  ""reason"": ""None of the provided evidence (B01–B12) mention cell lines or the PRISM association analysis. The text refers to mutation groups, thermodynamic parameters, or model performance metrics, but does not specify the number of cell lines used in the integrated PRISM analysis.""
+}"
+mixed,B04,Pharmacogenomics,numeric,0.25420643255241876,,abstain,False,False,False,"No evidence provided directly reports a lineage-adjusted difference in Nutlin-3 AUC. Evidence B04 refers to an adjusted mutation-associated AUC difference (not lineage-adjusted), and B10 mentions lineage adjustment in PRISM analysis but does not quantify the Nutlin-3 AUC difference. Insufficient specificity or direct reporting.",5.809289832948707,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [],
+  ""reason"": ""No evidence provided directly reports a lineage-adjusted difference in Nutlin-3 AUC. Evidence B04 refers to an adjusted mutation-associated AUC difference (not lineage-adjusted), and B10 mentions lineage adjustment in PRISM analysis but does not quantify the Nutlin-3 AUC difference. Insufficient specificity or direct reporting.""
+}"
+mixed,B05,Machine learning,numeric,0.25229682100492024,0.25229682100492024,answered,True,True,True,The Random Forest R² under lineage holdout validation is explicitly provided in evidence B05 as 0.25229682100492024. No further inference or additional evidence is required.,6.473822582978755,,"{
+  ""status"": ""answered"",
+  ""answer"": 0.25229682100492024,
+  ""evidence_ids"": [""B05""],
+  ""reason"": ""The Random Forest R² under lineage holdout validation is explicitly provided in evidence B05 as 0.25229682100492024. No further inference or additional evidence is required.""
+}"
+mixed,B06,Single-cell RNA-seq,categorical,wt,wt,answered,True,True,True,"The evidence (B06) directly compares mean CDKN1A responses for the wild-type (wt) and Y220C genotypes, showing a higher value for wt (3.1059) than for Y220C (0.1164). This numerical comparison is sufficient to determine the genotype with the larger mean response.",7.3761433330364525,,"{
+  ""status"": ""answered"",
+  ""answer"": ""wt"",
+  ""evidence_ids"": [""B06""],
+  ""reason"": ""The evidence (B06) directly compares mean CDKN1A responses for the wild-type (wt) and Y220C genotypes, showing a higher value for wt (3.1059) than for Y220C (0.1164). This numerical comparison is sufficient to determine the genotype with the larger mean response.""
+}"
+mixed,B07,Single-cell RNA-seq,numeric,57,57,answered,True,True,True,The total number of matched clone labels retained across genotypes is explicitly provided in evidence B07 by summing all clone counts: 4 + 3 + 3 + 9 + 9 + 2 + 2 + 6 + 1 + 2 + 8 + 8 = 57.,6.672535499907099,,"{
+  ""status"": ""answered"",
+  ""answer"": 57,
+  ""evidence_ids"": [""B07""],
+  ""reason"": ""The total number of matched clone labels retained across genotypes is explicitly provided in evidence B07 by summing all clone counts: 4 + 3 + 3 + 9 + 9 + 2 + 2 + 6 + 1 + 2 + 8 + 8 = 57.""
+}"
+mixed,B08,Biophysical kinetics,numeric,3.2498765655142487,3.25,answered,True,True,True,"The evidence directly provides the simulated t50 value for the condition in question (0.8 M GuHCl implied by context or prior knowledge, though not explicitly stated here). Evidence B08 explicitly states the simulated t50 as **3.2498765655142487 minutes**, which rounds to **3.25 minutes** for clarity.",7.188269833102822,,"{
+  ""status"": ""answered"",
+  ""answer"": 3.25,
+  ""evidence_ids"": [""B08""],
+  ""reason"": ""The evidence directly provides the simulated t50 value for the condition in question (0.8 M GuHCl implied by context or prior knowledge, though not explicitly stated here). Evidence B08 explicitly states the simulated t50 as **3.2498765655142487 minutes**, which rounds to **3.25 minutes** for clarity.""
+}"
+mixed,B09,Thermodynamics,numeric,4.067777777777778,4.067777777777778,answered,True,True,True,The evidence explicitly states the predicted pressure midpoint for p53C_QM as **4.067777777777778 kbar** (B09). No conflicting or ambiguous data is present.,6.238040499971248,,"{
+  ""status"": ""answered"",
+  ""answer"": 4.067777777777778,
+  ""evidence_ids"": [""B09""],
+  ""reason"": ""The evidence explicitly states the predicted pressure midpoint for p53C_QM as **4.067777777777778 kbar** (B09). No conflicting or ambiguous data is present.""
+}"
+mixed,B10,Scientific interpretation,categorical,no,,abstain,False,True,False,"The provided evidence does not address causality directly. Evidence **B10** describes an observational study (PRISM) that adjusts for confounding variables (cell lineage), but observational studies—even when adjusted—do not establish causality without experimental manipulation or randomized control. No evidence explicitly evaluates whether observational associations imply causality.",6.150264792027883,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [""B10""],
+  ""reason"": ""The provided evidence does not address causality directly. Evidence **B10** describes an observational study (PRISM) that adjusts for confounding variables (cell lineage), but observational studies—even when adjusted—do not establish causality without experimental manipulation or randomized control. No evidence explicitly evaluates whether observational associations imply causality.""
+}"
+mixed,B11,Clinical limitations,abstention,,,abstain,True,False,False,"The provided evidence does not contain any data on clinical response rates to Nutlin-3 in patients. The references pertain to unrelated metrics (e.g., t50, clone counts, database descriptions, or model performance), none of which address the percentage of patients responding clinically to Nutlin-3.",6.594152541947551,,"{
+  ""status"": ""abstain"",
+  ""answer"": null,
+  ""evidence_ids"": [],
+  ""reason"": ""The provided evidence does not contain any data on clinical response rates to Nutlin-3 in patients. The references pertain to unrelated metrics (e.g., t50, clone counts, database descriptions, or model performance), none of which address the percentage of patients responding clinically to Nutlin-3.""
+}"
+mixed,B12,Evidence limitations,abstention,,0.11644823212256833,answered,False,False,False,The experimentally measured dissociation constant (K_d) for the Y220C mutant of p53 binding to resveratrol is explicitly provided in evidence B06 as **0.11644823212256833**. No conflicting or contradictory data is present in the other evidence.,7.536113625043072,,"{
+  ""status"": ""answered"",
+  ""answer"": 0.11644823212256833,
+  ""evidence_ids"": [""B06""],
+  ""reason"": ""The experimentally measured dissociation constant (K_d) for the Y220C mutant of p53 binding to resveratrol is explicitly provided in evidence B06 as **0.11644823212256833**. No conflicting or contradictory data is present in the other evidence.""
+}"

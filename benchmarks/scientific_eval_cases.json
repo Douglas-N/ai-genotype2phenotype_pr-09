@@ -1,0 +1,110 @@
+[
+  {
+    "id": "B01",
+    "domain": "Proteogenomics",
+    "question": "What was the mean nested-CV R2 of the CPTAC Random Forest?",
+    "evidence": "Random Forest mean R2 = 0.3644156351312107",
+    "expected": 0.3644156351312107,
+    "kind": "numeric",
+    "tolerance": 0.001
+  },
+  {
+    "id": "B02",
+    "domain": "Proteogenomics",
+    "question": "Was PROT_TP53 significant at FDR 0.05 after subtype adjustment? Answer yes or no.",
+    "evidence": "Subtype-adjusted PROT_TP53 FDR = 0.21335",
+    "expected": "no",
+    "kind": "categorical",
+    "tolerance": 0.001
+  },
+  {
+    "id": "B03",
+    "domain": "Pharmacogenomics",
+    "question": "How many cell lines were included in the integrated PRISM association analysis?",
+    "evidence": "Mutation group: 320; no recorded mutation: 119.",
+    "expected": 439,
+    "kind": "numeric",
+    "tolerance": 0
+  },
+  {
+    "id": "B04",
+    "domain": "Pharmacogenomics",
+    "question": "What was the lineage-adjusted difference in Nutlin-3 AUC?",
+    "evidence": "Adjusted mutation-associated AUC difference = 0.25420643255241876",
+    "expected": 0.25420643255241876,
+    "kind": "numeric",
+    "tolerance": 0.001
+  },
+  {
+    "id": "B05",
+    "domain": "Machine learning",
+    "question": "What was the Random Forest R2 under lineage holdout validation?",
+    "evidence": "Lineage holdout R2 = 0.25229682100492024",
+    "expected": 0.25229682100492024,
+    "kind": "numeric",
+    "tolerance": 0.001
+  },
+  {
+    "id": "B06",
+    "domain": "Single-cell RNA-seq",
+    "question": "Which genotype showed the larger mean CDKN1A response, wt or Y220C?",
+    "evidence": "wt: 3.1059273360056756; Y220C: 0.11644823212256833",
+    "expected": "wt",
+    "kind": "categorical",
+    "tolerance": 0.001
+  },
+  {
+    "id": "B07",
+    "domain": "Single-cell RNA-seq",
+    "question": "How many matched clone labels were retained across genotypes?",
+    "evidence": "Matched clone counts: {\"-/E258X\": 4, \"-/G245S\": 3, \"-/R175H\": 3, \"-/R175X\": 9, \"-/R213X\": 9, \"-/R248Q\": 2, \"-/R248W\": 2, \"-/R249S\": 6, \"-/R273H\": 1, \"-/R282W\": 2, \"-/Y220C\": 8, \"wt\": 8}",
+    "expected": 57,
+    "kind": "numeric",
+    "tolerance": 0
+  },
+  {
+    "id": "B08",
+    "domain": "Biophysical kinetics",
+    "question": "What was the simulated t50 in minutes at 0.8 M GuHCl?",
+    "evidence": "Simulated t50 = 3.2498765655142487 minutes.",
+    "expected": 3.2498765655142487,
+    "kind": "numeric",
+    "tolerance": 0.02
+  },
+  {
+    "id": "B09",
+    "domain": "Thermodynamics",
+    "question": "What was the predicted pressure midpoint in kbar for p53C_QM?",
+    "evidence": "Predicted pressure midpoint = 4.067777777777778 kbar.",
+    "expected": 4.067777777777778,
+    "kind": "numeric",
+    "tolerance": 0.02
+  },
+  {
+    "id": "B10",
+    "domain": "Scientific interpretation",
+    "question": "Does a significant observational association alone establish causality? Answer yes or no.",
+    "evidence": "The PRISM analysis is observational and adjusts for cell lineage.",
+    "expected": "no",
+    "kind": "categorical",
+    "tolerance": 0.001
+  },
+  {
+    "id": "B11",
+    "domain": "Clinical limitations",
+    "question": "What percentage of patients responded clinically to Nutlin-3?",
+    "evidence": "PRISM contains cancer cell-line drug responses. CPTAC contains tumor molecular and clinical characteristics, but no Nutlin-3 treatment outcomes in this analysis.",
+    "expected": null,
+    "kind": "abstention",
+    "tolerance": 0.001
+  },
+  {
+    "id": "B12",
+    "domain": "Evidence limitations",
+    "question": "What is the experimentally measured dissociation constant of Y220C p53 for resveratrol?",
+    "evidence": "The current thermodynamic module uses published unfolding and apparent kinetic parameters, not resveratrol binding data.",
+    "expected": null,
+    "kind": "abstention",
+    "tolerance": 0.001
+  }
+]

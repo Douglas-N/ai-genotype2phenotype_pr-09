@@ -1,0 +1,2 @@
+n_mutation,n_no_recorded_mutation,median_auc_mutation,median_auc_no_mutation,rank_biserial,p_value
+320,119,1.27177475247869,0.889555000395299,0.6110294117647059,7.186908895679037e-23
